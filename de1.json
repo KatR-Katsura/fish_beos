@@ -1,0 +1,336 @@
+{
+  "id": 1,
+  "title": "ENGLISH 10 - FINAL TEST 1",
+  "subject": "Tiếng Anh 10 - Đề ôn kiểm tra cuối học kỳ I",
+  "answerSource": "Ảnh đề không có đáp án. Đáp án do Claude tự giải, cần đối chiếu với đáp án của thầy cô.",
+  "sections": [
+    {
+      "type": "arrange",
+      "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful letter or paragraph in each of the following questions.",
+      "questions": [
+        {
+          "n": 1,
+          "stem": "a. Furthermore, joining volunteer clubs helps teenagers build teamwork skills and gain real-life experience.\nb. Dear Mai, I hope you are doing well! I'm writing to share why I think doing community service is so meaningful for students like us.\nc. Best wishes,\nd. First, helping elderly neighbors or cleaning up local parks makes our neighborhoods cleaner and happier.\ne. Why don't we sign up for the Green School project together this weekend?",
+          "options": {
+            "A": "b – d – a – e – c",
+            "B": "b – a – d – e – c",
+            "C": "d – b – a – c – e",
+            "D": "b – d – e – a – c"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 2,
+          "stem": "a. I'm writing to invite you to my birthday party this Saturday evening.\nb. Dear Nam,\nc. There will be pizza, fruit, and some fun games for everyone.\nd. Please let me know if you can come so I can prepare enough food.\ne. How are you doing with your studies at school?\nf. Best wishes,\ng. The party starts at 6:00 p.m. in my backyard.",
+          "options": {
+            "A": "b – e – a – g – c – d – f",
+            "B": "b – a – e – c – g – d – f",
+            "C": "b – e – a – c – g – d – f",
+            "D": "e – b – a – g – c – d – f"
+          },
+          "answer": "A",
+          "note": "Cả A và C đều khá hợp lý (a-g-c hoặc a-c-g). Cần đối chiếu đáp án của thầy cô."
+        },
+        {
+          "n": 3,
+          "stem": "a. Over the past few years, green inventions have become more popular in daily life.\nb. For instance, solar-powered chargers allow people to power their devices without relying on fossil fuels.\nc. As a result, these eco-friendly products reduce carbon emissions and protect the environment.\nd. Many young inventors are now designing smart tools that save energy at home and school.",
+          "options": {
+            "A": "a – d – b – c",
+            "B": "a – b – d – c",
+            "C": "d – a – c – b",
+            "D": "b – a – d – c"
+          },
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the correct answer to each of the following questions.",
+      "questions": [
+        {
+          "n": 4,
+          "stem": "While my brother ____ dinner in the kitchen, the power suddenly went out.",
+          "options": {
+            "A": "cooks",
+            "B": "were cooking",
+            "C": "was cooking",
+            "D": "has cooked"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 5,
+          "stem": "Look at those dark clouds in the sky. It ____ heavily soon.",
+          "options": {
+            "A": "rains",
+            "B": "is going to rain",
+            "C": "rained",
+            "D": "are going to rain"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 6,
+          "stem": "Nam ____ in this eco-friendly neighborhood since his family moved here in 2021.",
+          "options": {
+            "A": "lives",
+            "B": "lived",
+            "C": "has lived",
+            "D": "have lived"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 7,
+          "stem": "The documentary about him was so ____ that everyone in the room sat in silence.",
+          "options": {
+            "A": "move",
+            "B": "moved",
+            "C": "moving",
+            "D": "movement"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 8,
+          "stem": "Our school's charity campaign has been very ____ in raising money for disadvantaged children.",
+          "options": {
+            "A": "success",
+            "B": "succeed",
+            "C": "successful",
+            "D": "successfully"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 9,
+          "stem": "Using single-use plastic bags is ____ to marine life and soil quality.",
+          "options": {
+            "A": "harm",
+            "B": "harmful",
+            "C": "harmless",
+            "D": "harmfully"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 10,
+          "stem": "Teenagers should avoid ____ too much time on social media late at night.",
+          "options": {
+            "A": "spend",
+            "B": "to spend",
+            "C": "spending",
+            "D": "spent"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 11,
+          "stem": "My parents always encourage me ____ part in community activities during summer holidays.",
+          "options": {
+            "A": "take",
+            "B": "taking",
+            "C": "to take",
+            "D": "took"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 12,
+          "stem": "Instead of throwing away old clothes, we can ____ them to local charities.",
+          "options": {
+            "A": "give away",
+            "B": "put off",
+            "C": "turn down",
+            "D": "take after"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 13,
+          "stem": "Household chores should be ____ fairly among all family members to build strong bonds.",
+          "options": {
+            "A": "made",
+            "B": "shared",
+            "C": "taken",
+            "D": "kept"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 14,
+          "stem": "Every year, thousands of trees ____ in this area to restore the forest.",
+          "options": {
+            "A": "plant",
+            "B": "are planted",
+            "C": "were planted",
+            "D": "is planted"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 15,
+          "stem": "A new community library ____ in our town last month.",
+          "options": {
+            "A": "were built",
+            "B": "built",
+            "C": "was built",
+            "D": "has been built"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 16,
+          "stem": "We need to cut down ____ plastic waste so we can protect our oceans.",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "at",
+            "D": "to"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 17,
+          "stem": "Doing housework teaches children to be responsible ____ their own actions.",
+          "options": {
+            "A": "for",
+            "B": "with",
+            "C": "about",
+            "D": "from"
+          },
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the correct word or phrase that best fits each of the numbered blanks from 18 to 22.",
+      "questions": [
+        {
+          "n": 18,
+          "stem": "inspire (18) ____",
+          "options": {
+            "A": "creative",
+            "B": "creativity",
+            "C": "creatively",
+            "D": "create"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 19,
+          "stem": "can (19) ____ your hearing",
+          "options": {
+            "A": "impair",
+            "B": "injure",
+            "C": "wound",
+            "D": "spoil"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 20,
+          "stem": "develop their (20) ____ skills",
+          "options": {
+            "A": "musical",
+            "B": "historical",
+            "C": "natural",
+            "D": "financial"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 21,
+          "stem": "connects everyone (21) ____ the world",
+          "options": {
+            "A": "on",
+            "B": "around",
+            "C": "at",
+            "D": "into"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 22,
+          "stem": "(22) ____, it encourages creativity",
+          "options": {
+            "A": "Therefore",
+            "B": "However",
+            "C": "Moreover",
+            "D": "Otherwise"
+          },
+          "answer": "C"
+        }
+      ],
+      "passage": "Music plays an important role in daily life and brings people together across different cultures. Many young people enjoy listening to live performances because they create an energetic atmosphere and inspire (18) ____. At local concerts, audiences can experience powerful vocals, catchy melodies, and talented artists performing right before their eyes. Attending music events is also a great way to relax after stressful study hours. However, loud sound systems can (19) ____ your hearing if you stand too close to the speakers without protection for hours. Organizers often remind visitors to take short breaks away from noise and stay hydrated during long outdoor shows. In addition, supporting community talent helps young musicians gain confidence and develop their (20) ____ skills. Whether you prefer classical pieces, pop hits, or traditional folk songs, music remains a universal language that connects everyone (21) ____ the world. (22) ____, it encourages creativity and helps people express emotions that are sometimes difficult to put into words."
+    },
+    {
+      "type": "rewrite",
+      "instruction": "Rewrite the following sentences without changing their original meaning.",
+      "questions": [
+        {
+          "n": 31,
+          "stem": "Local students write short stories for the school magazine every month.",
+          "answer": "Short stories are written by local students for the school magazine every month.",
+          "lead": "Short stories"
+        },
+        {
+          "n": 32,
+          "stem": "The council didn't make a final decision on the new park design last week.",
+          "answer": "A final decision on the new park design wasn't made by the council last week.",
+          "lead": "A final decision"
+        },
+        {
+          "n": 33,
+          "stem": "It rained heavily. We still went to the music show. (Combine using “although”)",
+          "answer": "Although it rained heavily, we still went to the music show."
+        },
+        {
+          "n": 34,
+          "stem": "Lan didn't bring her umbrella, so she got wet on the way home. (Rewrite using “because”)",
+          "answer": "Lan got wet on the way home because she didn't bring her umbrella.",
+          "lead": "Lan got wet"
+        },
+        {
+          "n": 35,
+          "stem": "Lan sang an English song beautifully on the stage, and everyone noticed it. (Use HEAR)",
+          "answer": "Everyone heard Lan sing an English song beautifully on the stage.",
+          "lead": "Everyone heard"
+        },
+        {
+          "n": 36,
+          "stem": "My parents don't allow me to stay out past 10 p.m. on weekdays. (Use LET)",
+          "answer": "My parents don't let me stay out past 10 p.m. on weekdays.",
+          "lead": "My parents"
+        },
+        {
+          "n": 37,
+          "stem": "When I walked past the music room, Lan was playing the piano beautifully. (Use I saw)",
+          "answer": "I saw Lan playing the piano beautifully when I walked past the music room.",
+          "lead": "I saw"
+        },
+        {
+          "n": 38,
+          "stem": "They started learning to play the guitar two years ago.",
+          "answer": "They have learned (been learning) to play the guitar for two years.",
+          "lead": "They have"
+        },
+        {
+          "n": 39,
+          "stem": "This is the first time I have ever attended such an inspiring cultural event.",
+          "answer": "I have never attended such an inspiring cultural event before.",
+          "lead": "I have"
+        },
+        {
+          "n": 40,
+          "stem": "I haven't visited my grandparents in the countryside since last Tet.",
+          "answer": "The last time I visited my grandparents in the countryside was last Tet.",
+          "lead": "The last time"
+        }
+      ]
+    }
+  ],
+  "missing": "Tờ giấy gốc nhảy số từ câu 22 sang câu 31 (ảnh liền mạch, không thiếu trang). Đề này không có câu 23-30, đừng bịa thêm."
+}

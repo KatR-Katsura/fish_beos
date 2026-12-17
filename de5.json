@@ -1,0 +1,331 @@
+{
+  "id": 5,
+  "title": "ENGLISH 10 - FINAL TEST 5",
+  "subject": "Tiếng Anh 10 - Đề ôn kiểm tra cuối học kỳ I",
+  "answerSource": "Ảnh đề không có đáp án. Đáp án do Claude tự giải, cần đối chiếu với đáp án của thầy cô.",
+  "sections": [
+    {
+      "type": "arrange",
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text in each of the following questions from 1 to 3.",
+      "questions": [
+        {
+          "n": 1,
+          "stem": "Dear Sir or Madam,\na. I would also be grateful if you could tell me how many students there are in each class.\nb. I am writing to enquire about the two-week English summer course advertised on your website.\nc. I look forward to receiving your reply.\nd. I would therefore like to know whether accommodation is included in the course fee.\ne. I am seventeen and live in Da Nang, so I would need somewhere to stay during the course.\nYours faithfully, Do Minh Chau",
+          "options": {
+            "A": "b – d – e – a – c",
+            "B": "b – a – e – d – c",
+            "C": "b – e – d – a – c",
+            "D": "b – e – a – c – d"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 2,
+          "stem": "a. It also includes the remains of Hoa Lu, which served as the capital of Vietnam in the tenth century.\nb. Today, the challenge is to welcome growing numbers of tourists without damaging the very landscape they come to see.\nc. In 2014, it became the first site in Southeast Asia to be recognised by UNESCO for both its natural and its cultural value.\nd. Trang An, in the northern province of Ninh Binh, is a landscape of limestone peaks, rivers and caves that visitors explore by small rowing boat.\ne. Its cultural importance comes partly from archaeological finds in its caves, which show that people lived there tens of thousands of years ago.",
+          "options": {
+            "A": "d – e – c – a – b",
+            "B": "c – d – e – a – b",
+            "C": "d – c – a – e – b",
+            "D": "d – c – e – a – b"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 3,
+          "stem": "Dear Sir or Madam,\na. When it finally arrived yesterday, I found that the screen was badly cracked.\nb. I am writing to complain about a tablet that I ordered from your website on 2 March.\nc. I would therefore be grateful if you could send me a replacement as soon as possible.\nd. Although I was promised delivery within three days, the parcel took more than two weeks to arrive.\ne. I look forward to hearing from you.\nYours faithfully, Tran Bao Ngoc",
+          "options": {
+            "A": "b – a – d – c – e",
+            "B": "d – b – a – c – e",
+            "C": "b – d – a – c – e",
+            "D": "b – d – c – a – e"
+          },
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "instruction": "Mark the letter A, B, C or D to indicate the correct answer to each of the following questions.",
+      "questions": [
+        {
+          "n": 4,
+          "stem": "Since Tom ____, I have heard nothing from him.",
+          "options": {
+            "A": "had left",
+            "B": "left",
+            "C": "has left",
+            "D": "was left"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 5,
+          "stem": "At this time last night while people were talking to each other, he ____ his book.",
+          "options": {
+            "A": "was reading",
+            "B": "is reading",
+            "C": "have read",
+            "D": "reads"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 6,
+          "stem": "First thing in the morning, I ____ a cup of milk tea.",
+          "options": {
+            "A": "has",
+            "B": "am having",
+            "C": "have",
+            "D": "will have"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 7,
+          "stem": "I would like to continue to lend my helping hands to achieve the goal of giving all children an equal chance of having ____ futures.",
+          "options": {
+            "A": "succeed",
+            "B": "successive",
+            "C": "successful",
+            "D": "succeeding"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 8,
+          "stem": "He is so ____ about volunteering at the centre.",
+          "options": {
+            "A": "excite",
+            "B": "exciting",
+            "C": "excitement",
+            "D": "excited"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 9,
+          "stem": "We need to be ____ when we record the donations.",
+          "options": {
+            "A": "careless",
+            "B": "careful",
+            "C": "cared",
+            "D": "caring"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 10,
+          "stem": "Daniel stopped ____ to music to concentrate on his work.",
+          "options": {
+            "A": "listen",
+            "B": "to listening",
+            "C": "to listen",
+            "D": "listening"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 11,
+          "stem": "My husband was too tall ____ through the door.",
+          "options": {
+            "A": "go",
+            "B": "going",
+            "C": "to go",
+            "D": "went"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 12,
+          "stem": "We do not like ____ on animals.",
+          "options": {
+            "A": "experiences",
+            "B": "experiments",
+            "C": "exercises",
+            "D": "expressions"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 13,
+          "stem": "They ____ a new camera in the classroom to monitor the activities.",
+          "options": {
+            "A": "applied",
+            "B": "installed",
+            "C": "displayed",
+            "D": "stored"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 14,
+          "stem": "My brother ____ a set of toys for his 7th birthday.",
+          "options": {
+            "A": "was given",
+            "B": "gave",
+            "C": "was giving",
+            "D": "give"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 15,
+          "stem": "The documents ____ by the secretary before the meeting.",
+          "options": {
+            "A": "are going to type",
+            "B": "will type",
+            "C": "are typing",
+            "D": "are going to be typed"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 16,
+          "stem": "The charity is involved ____ helping homeless people in the city.",
+          "options": {
+            "A": "on",
+            "B": "at",
+            "C": "of",
+            "D": "in"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 17,
+          "stem": "Deforestation has already caused damage ____ several species' natural habitats.",
+          "options": {
+            "A": "to",
+            "B": "with",
+            "C": "for",
+            "D": "in"
+          },
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C or D to indicate the correct word or phrase that best fits each of the numbered blanks.",
+      "questions": [
+        {
+          "n": 18,
+          "stem": "the awards for British (18) ____ of the year",
+          "options": {
+            "A": "art",
+            "B": "artistic",
+            "C": "artist",
+            "D": "artistically"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 19,
+          "stem": "Styles swept all categories in which he was nominated (19) ____ he also found great success at this year's Grammys.",
+          "options": {
+            "A": "but",
+            "B": "because",
+            "C": "or",
+            "D": "and"
+          },
+          "answer": "D",
+          "note": "Ngữ cảnh nghiêng về 'and', nhưng 'but' cũng có thể nằm trong đáp án gốc. Cần đối chiếu."
+        },
+        {
+          "n": 20,
+          "stem": "included in the album's three (20) ____",
+          "options": {
+            "A": "singles",
+            "B": "instruments",
+            "C": "awards",
+            "D": "audience"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 21,
+          "stem": "features that come together to (21) ____ a hit",
+          "options": {
+            "A": "do",
+            "B": "take",
+            "C": "show",
+            "D": "make"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 22,
+          "stem": "a combination (22) ____ musical style and technique",
+          "options": {
+            "A": "in",
+            "B": "of",
+            "C": "with",
+            "D": "for"
+          },
+          "answer": "B"
+        }
+      ],
+      "passage": "At this year's Brit Awards, British artist Harry Styles took home the most desirable award of the night, album of the year, for Harry's House. Styles also took home the awards for British (18) ____ of the year, song of the year (for As It Was) and best pop/R&B act. Styles swept all categories in which he was nominated (19) ____ he also found great success at this year's Grammys. He won three of the six awards he was nominated for, one of which was the ceremony's most sought-after award, Album of the Year – beating Beyonce.\nStyles has found worldwide success with Harry's House. It is a good pop record that inspires joy and comfort through its breezy nature. This sort of happy, easy listening is included in the album's three (20) ____ – As It Was, Late Night Talking and Music for a Sushi Restaurant.\nIt's difficult to point out what makes a good pop song. The features that come together to (21) ____ a hit are often difficult to describe for most song writers. The sociologist Antoine Hennion (1983) suggested that it was a combination (22) ____ musical style and technique, the producer, the media, and the public. All combine to create a successful song."
+    },
+    {
+      "type": "rewrite",
+      "instruction": "SENTENCE TRANSFORMATION",
+      "questions": [
+        {
+          "n": 1,
+          "stem": "He refused to sing in front of the large crowd because he was nervous. (SO)",
+          "answer": "He was nervous, so he refused to sing in front of the large crowd."
+        },
+        {
+          "n": 2,
+          "stem": "I love to listen to classical music. My friend prefers rock and pop. (BUT)",
+          "answer": "I love to listen to classical music, but my friend prefers rock and pop."
+        },
+        {
+          "n": 3,
+          "stem": "The government will promote renewable energy sources to reduce greenhouse gas emissions.",
+          "answer": "Renewable energy sources will be promoted by the government to reduce greenhouse gas emissions.",
+          "lead": "Renewable"
+        },
+        {
+          "n": 4,
+          "stem": "Are scientists going to develop new technologies to combat climate change?",
+          "answer": "Are new technologies going to be developed by scientists to combat climate change?",
+          "lead": "Are new"
+        },
+        {
+          "n": 5,
+          "stem": "I spent 4 hours reading the first chapter of the book. (TOOK)",
+          "answer": "It took me 4 hours to read the first chapter of the book."
+        },
+        {
+          "n": 6,
+          "stem": "Jack's parents made him study a lot for the entrance exam to high school. (ASKED)",
+          "answer": "Jack's parents asked him to study a lot for the entrance exam to high school.",
+          "note": "Đáp án khác cấu trúc bị động cũng có thể được chấp nhận."
+        },
+        {
+          "n": 7,
+          "stem": "It is necessary to finish the work today.",
+          "answer": "You need to finish the work today.",
+          "lead": "You need"
+        },
+        {
+          "n": 8,
+          "stem": "I last read a book on September 20th. (SINCE)",
+          "answer": "I haven't read a book since September 20th."
+        },
+        {
+          "n": 9,
+          "stem": "An began to be interested in healthy eating 3 years ago. (HAS)",
+          "answer": "An has been interested in healthy eating for 3 years.",
+          "note": "Đề in 'An', có thể là tên 'Ân/An'."
+        },
+        {
+          "n": 10,
+          "stem": "I have never seen that play before. (THE FIRST)",
+          "answer": "This is the first time I have seen that play."
+        }
+      ]
+    }
+  ]
+}
