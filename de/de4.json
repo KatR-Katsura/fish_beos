@@ -1,0 +1,331 @@
+{
+  "id": 4,
+  "title": "ENGLISH 10 - FINAL TEST 4",
+  "subject": "Tiếng Anh 10 - Đề ôn kiểm tra cuối học kỳ I",
+  "answerSource": "Ảnh đề không có đáp án. Đáp án do Claude tự giải, cần đối chiếu với đáp án của thầy cô.",
+  "sections": [
+    {
+      "type": "arrange",
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 1 to 3.",
+      "questions": [
+        {
+          "n": 1,
+          "stem": "a. I am writing to tell you about our class charity event last Friday.\nb. We collected books, notebooks and school supplies for children in need.\nc. Dear Anna,\nd. It was a meaningful experience, and everyone worked enthusiastically.\ne. Best wishes, Minh",
+          "options": {
+            "A": "c – a – b – d – e",
+            "B": "a – c – b – e – d",
+            "C": "c – b – a – d – e",
+            "D": "c – a – d – e – b"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 2,
+          "stem": "Hi Linh,\na. Thanks for inviting me to your birthday party. It was so much fun!\nb. I really enjoyed meeting your friends and spending time with everyone.\nc. Also, the decorations and food were amazing! Did you make the cake yourself?\nd. I'm looking forward to our next gathering. Let me know when you're free.\ne. Hope you had as much fun as I did!\nBest, Linda",
+          "options": {
+            "A": "a – c – b – e – d",
+            "B": "a – b – c – e – d",
+            "C": "d – e – a – b – c",
+            "D": "e – c – b – d – a"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 3,
+          "stem": "a. Also, you can also make new friends through this platform. When you connect with people from all over the world, it opens doors to learning about new cultures, values and traditions from different countries.\nb. In addition to this, it is also a great source of information and news. It helps in staying updated with the latest happenings in the world and subscribing to popular fan pages to get the latest updates\nc. Firstly, most importantly, it allows you to get in touch with people from the other side of the world without spending a penny. It is also a great way to connect with old school friends and college friends.\nd. Last but not least, You can get great opportunities for employment through social media too.\ne. When we look at the positive aspect of the facebook, we find numerous benefits.",
+          "options": {
+            "A": "e – a – c – b – d",
+            "B": "c – e – a – b – d",
+            "C": "c – a – b – d – e",
+            "D": "e – c – a – b – d"
+          },
+          "answer": "D",
+          "note": "Trong ảnh các ý chỉ có dấu chấm đầu dòng, không ghi chữ a-e. Đã gán a-e theo thứ tự in trong ảnh."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the correct answer to each of the following questions.",
+      "questions": [
+        {
+          "n": 4,
+          "stem": "Jenny often ____ jeans and T-shirt at school but she ____ a gorgeous dress today.",
+          "options": {
+            "A": "wears – is wearing",
+            "B": "is wearing – wears",
+            "C": "wear – is wearing",
+            "D": "wears – wears"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 5,
+          "stem": "Her children ____ their homework yet. They are still working on it.",
+          "options": {
+            "A": "hasn't finished",
+            "B": "hasn't finishing",
+            "C": "haven't finished",
+            "D": "haven't finishing"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 6,
+          "stem": "Look at those dark clouds! It ____ soon.",
+          "options": {
+            "A": "rains",
+            "B": "is raining",
+            "C": "is going to rain",
+            "D": "rained"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 7,
+          "stem": "The students felt ____ after completing the community project successfully.",
+          "options": {
+            "A": "satisfaction",
+            "B": "satisfied",
+            "C": "satisfying",
+            "D": "satisfy"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 8,
+          "stem": "Fundraising for charity is a ____ thing for everyone to do to help the community.",
+          "options": {
+            "A": "meant",
+            "B": "meaningful",
+            "C": "meaningless",
+            "D": "meaning"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 9,
+          "stem": "The book was so ____ that I read it twice.",
+          "options": {
+            "A": "interested",
+            "B": "interesting",
+            "C": "hopeless",
+            "D": "helplessly"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 10,
+          "stem": "We expect Linh ____ to the airport late as the plane will take off in 15 minutes.",
+          "options": {
+            "A": "to come",
+            "B": "not to come",
+            "C": "not coming",
+            "D": "coming"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 11,
+          "stem": "Our class has decided ____ old books to children in a rural area.",
+          "options": {
+            "A": "donate",
+            "B": "donating",
+            "C": "to donate",
+            "D": "donated"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 12,
+          "stem": "Mr. Chen is more ____ because he has finally agreed to allow his daughter to join an overseas volunteer organisation in Africa.",
+          "options": {
+            "A": "single-minded",
+            "B": "narrow-minded",
+            "C": "absent-minded",
+            "D": "open-minded"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 13,
+          "stem": "Doing small things can ____ a big difference to the community.",
+          "options": {
+            "A": "make",
+            "B": "do",
+            "C": "take",
+            "D": "have"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 14,
+          "stem": "As planned, the Christmas party ____ at Mandison's next year.",
+          "options": {
+            "A": "is going to be held",
+            "B": "will be held",
+            "C": "is held",
+            "D": "will hold"
+          },
+          "answer": "A",
+          "note": "A hay B đều có thể đúng ('as planned' nghiêng về 'be going to'). Cần đối chiếu đáp án."
+        },
+        {
+          "n": 15,
+          "stem": "J.K. Rowling's “Harry Potter” books ____ in many countries.",
+          "options": {
+            "A": "has been published",
+            "B": "have been published",
+            "C": "was published",
+            "D": "were published"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 16,
+          "stem": "I've looked ____ my book everywhere but I can't find it.",
+          "options": {
+            "A": "for",
+            "B": "after",
+            "C": "at",
+            "D": "in"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 17,
+          "stem": "The club provides disadvantaged children ____ free books and school supplies.",
+          "options": {
+            "A": "for",
+            "B": "with",
+            "C": "about",
+            "D": "to"
+          },
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "instruction": "Read the text and choose a suitable word to fill in each blank.",
+      "questions": [
+        {
+          "n": 18,
+          "stem": "Considered one of the greatest (18) ____ of the 20th century",
+          "options": {
+            "A": "human",
+            "B": "humanism",
+            "C": "humanitarians",
+            "D": "humanize"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 19,
+          "stem": "taught in India (19) ____ 17 years",
+          "options": {
+            "A": "for",
+            "B": "since",
+            "C": "after",
+            "D": "from"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 20,
+          "stem": "“call within a call” to (20) ____ herself to caring for the sick and poor",
+          "options": {
+            "A": "allow",
+            "B": "devote",
+            "C": "encourage",
+            "D": "spend"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 21,
+          "stem": "(21) ____ Teresa enjoyed teaching at the school, she was increasingly upset",
+          "options": {
+            "A": "After",
+            "B": "Until",
+            "C": "Although",
+            "D": "Because"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 22,
+          "stem": "In 1979 she (22) ____ the Nobel Peace Prize",
+          "options": {
+            "A": "received",
+            "B": "recognized",
+            "C": "awarded",
+            "D": "presented"
+          },
+          "answer": "A"
+        }
+      ],
+      "passage": "MOTHER TERESA\n“Do not wait for leaders; do it alone, person to person.” – Mother Teresa\nMother Teresa was the founder of the Order of the Missionaries of Charity, a Roman Catholic congregation of women dedicated to helping the poor. Considered one of the greatest (18) ____ of the 20th century, she was officially recognised as Saint Teresa of Calcutta in 2016.\nBorn in 1910, in Skopje, Macedonia, Mother Teresa taught in India (19) ____ 17 years before in 1946 she experienced her “call within a call” to (20) ____ herself to caring for the sick and poor. (21) ____ Teresa enjoyed teaching at the school, she was increasingly upset by the poverty surrounding her in Calcutta: the Bengal famine of 1943 and the outbreak of Hindu/Muslim violence in August 1946. Her order established a nursing home; centres for the blind, aged, and disabled; and a leper colony. In 1979 she (22) ____ the Nobel Peace Prize for her humanitarian work. She died in September 1997 and was beatified in October 2003."
+    },
+    {
+      "type": "rewrite",
+      "instruction": "Rewrite these sentences:",
+      "questions": [
+        {
+          "n": 23,
+          "stem": "People use solar panels to produce electricity. (passive)",
+          "answer": "Solar panels are used to produce electricity."
+        },
+        {
+          "n": 24,
+          "stem": "Did the volunteers clean the beach last Saturday? (passive)",
+          "answer": "Was the beach cleaned by the volunteers last Saturday?"
+        },
+        {
+          "n": 25,
+          "stem": "The weather was really bad. We decided to stay at home. (conjunction)",
+          "answer": "The weather was really bad, so we decided to stay at home."
+        },
+        {
+          "n": 26,
+          "stem": "Although Tom had a good salary, he was unhappy in his job. (but)",
+          "answer": "Tom had a good salary, but he was unhappy in his job."
+        },
+        {
+          "n": 27,
+          "stem": "His father asked him to finish his homework by 10 o'clock. (let)",
+          "answer": "His father let him finish his homework by 10 o'clock.",
+          "note": "Từ gợi ý 'let' không khớp nghĩa với 'asked' (đề hơi lạ). Cần đối chiếu đáp án."
+        },
+        {
+          "n": 28,
+          "stem": "Linh was walking along the street with her new friend. We saw this yesterday morning. (see)",
+          "answer": "We saw Linh walking along the street with her new friend yesterday morning."
+        },
+        {
+          "n": 29,
+          "stem": "The English teacher made her students use their phones on this lesson. (allow)",
+          "answer": "The English teacher allowed her students to use their phones in this lesson."
+        },
+        {
+          "n": 30,
+          "stem": "Lan hasn't gone to Vung Tau before. (This is the first time…)",
+          "answer": "This is the first time Lan has gone to Vung Tau.",
+          "lead": "This is the first time"
+        },
+        {
+          "n": 31,
+          "stem": "I started teaching English at this school 13 years ago. (have)",
+          "answer": "I have taught (been teaching) English at this school for 13 years.",
+          "lead": "I have"
+        },
+        {
+          "n": 32,
+          "stem": "Peter hasn't visited his grandparents for 5 weeks. (The last time…)",
+          "answer": "The last time Peter visited his grandparents was 5 weeks ago.",
+          "lead": "The last time"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "id": 3,
+  "title": "ENGLISH 10 - FINAL TEST 3",
+  "subject": "Tiếng Anh 10 - Đề ôn kiểm tra cuối học kỳ I",
+  "answerSource": "Ảnh đề không có đáp án. Đáp án do Claude tự giải, cần đối chiếu với đáp án của thầy cô.",
+  "sections": [
+    {
+      "type": "arrange",
+      "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the correct arrangement of the sentences to make a meaningful paragraph or letter in each of the following questions.",
+      "questions": [
+        {
+          "n": 1,
+          "stem": "a. Dear Peter, I hope you are well! I have been thinking about why it is important for us to preserve our heritage and how to do it.\nb. Some reasons and ways above are to help preserve and develop the heritage sites with cultural and natural values.\nc. Firstly, learning about cultural heritage at school can help students understand the value of cultural heritage sites.\nd. Besides, introducing cultural heritage to foreign visitors through tourism activities will make it more widely known to people around the world.\ne. Also, promoting cultural heritage on social media may help spread information to more people quickly and effectively.\nf. Best wishes.",
+          "options": {
+            "A": "a – f – e – c – b – d",
+            "B": "a – e – b – e – c – f",
+            "C": "b – e – a – f – c – d",
+            "D": "a – c – e – d – b – f"
+          },
+          "answer": "D",
+          "note": "Các phương án A, B, C in đúng như ảnh (B lặp chữ e)."
+        },
+        {
+          "n": 2,
+          "stem": "a. Thirdly, the government needs to have policies to prioritize women, so that they have better chances to develop their ability, and better conditions to contribute more to society, and to compete equally with men.\nb. Dear Mary, I hope you've been doing well! I've been thinking of several ways to improve gender equality and give women better chances to develop their ability.\nc. Finally, more jobs should be made available to women so that they will have better conditions to develop themselves to be equal to men.\nd. Firstly, the importance and roles of women should be propagated to the development of society.\ne. Secondly, the education system should do more to improve the knowledge of people about women, and to eliminate the prejudice of neglecting women and their value.\nf. Lots of love.",
+          "options": {
+            "A": "b – c – a – e – d – f",
+            "B": "b – d – e – a – c – f",
+            "C": "b – a – d – e – c – f",
+            "D": "b – e – d – a – c – f"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 3,
+          "stem": "a. Additionally, it is music that helps people cheer up. Personally, it helps me feel better about everything around me and enjoy myself.\nb. Finally, music is an integral part in different ceremonies. In fact, it is very difficult to imagine a wedding or a funeral without solemn music.\nc. Firstly, music is one of the best ways to help people relax after a hard-working day.\nd. It is common knowledge that music plays a crucial role in our daily life. There are many reasons why people listen to music.\ne. In conclusion, I think music is the unique language, which expresses our connection with our culture and enhances our individual experiences. It is true that life is not worth living without a piece of music every day.",
+          "options": {
+            "A": "e – c – a – d – b",
+            "B": "d – c – a – b – e",
+            "C": "c – d – a – e – b",
+            "D": "c – a – b – d – e"
+          },
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the correct answer to each of the following questions.",
+      "questions": [
+        {
+          "n": 4,
+          "stem": "While I ____ for him to call up, he ____ a good time in the bar.",
+          "options": {
+            "A": "waited – was having",
+            "B": "was waiting – was having",
+            "C": "was waiting – had",
+            "D": "was waited – was waiting"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 5,
+          "stem": "Scientists ____ several eco-friendly batteries for electric vehicles since the beginning of this decade.",
+          "options": {
+            "A": "are inventing",
+            "B": "invent",
+            "C": "have invented",
+            "D": "invented"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 6,
+          "stem": "When we ____ in the rain, Sally's mother ____ past.",
+          "options": {
+            "A": "stood – drove",
+            "B": "were standing – drove",
+            "C": "were standing – was driving",
+            "D": "stood – was driving"
+          },
+          "answer": "B",
+          "note": "B hay C đều có thể chấp nhận được, cần đối chiếu đáp án."
+        },
+        {
+          "n": 7,
+          "stem": "Careless drivers who throw litter onto the street can cause ____ accidents.",
+          "options": {
+            "A": "harmless",
+            "B": "harmfully",
+            "C": "harm",
+            "D": "harmful"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 8,
+          "stem": "Your music is very ____. Can't you just stop it?",
+          "options": {
+            "A": "annoying",
+            "B": "interesting",
+            "C": "annoyed",
+            "D": "bored"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 9,
+          "stem": "This charity provides financial support and mental comfort to ____ children.",
+          "options": {
+            "A": "advantaged",
+            "B": "disadvantaged",
+            "C": "advantageous",
+            "D": "disadvantageous"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 10,
+          "stem": "She was old enough ____ up her own mind.",
+          "options": {
+            "A": "made",
+            "B": "make",
+            "C": "making",
+            "D": "to make"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 11,
+          "stem": "The coach made the players ____ two extra laps before ending the training session.",
+          "options": {
+            "A": "to run",
+            "B": "ran",
+            "C": "running",
+            "D": "run"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 12,
+          "stem": "Poor students cannot ____ an abundance of presents on their birthday.",
+          "options": {
+            "A": "look forward to",
+            "B": "put up with",
+            "C": "come up with",
+            "D": "cut down on"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 13,
+          "stem": "They visit a retirement home and ____ time doing fun activities with the elderly who lack immediate family.",
+          "options": {
+            "A": "spend",
+            "B": "lose",
+            "C": "waste",
+            "D": "consume"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 14,
+          "stem": "The boy ____ to the hospital immediately after the accident.",
+          "options": {
+            "A": "was taking",
+            "B": "took",
+            "C": "takes",
+            "D": "was taken"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 15,
+          "stem": "Money ____ to the homeless shelter by Larry.",
+          "options": {
+            "A": "donated",
+            "B": "was donating",
+            "C": "was donated",
+            "D": "donates"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 16,
+          "stem": "English teaching is considered a good example of a volunteer job which often turns ____ a career.",
+          "options": {
+            "A": "off",
+            "B": "up",
+            "C": "on",
+            "D": "into"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 17,
+          "stem": "The charity event was organized ____ cooperation with three local high schools.",
+          "options": {
+            "A": "at",
+            "B": "in",
+            "C": "on",
+            "D": "by"
+          },
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "instruction": "Read the following flyer and mark the letter A, B, C, or D on your answer sheet to indicate the correct word or phrase that best fits each of the numbered blanks from 18 to 23.",
+      "questions": [
+        {
+          "n": 18,
+          "stem": "helping you connect (18) ____ others",
+          "options": {
+            "A": "with",
+            "B": "on",
+            "C": "of",
+            "D": "about"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 19,
+          "stem": "Be part of our (19) ____ to restore beauty to local parks and streets.",
+          "options": {
+            "A": "reason",
+            "B": "excuse",
+            "C": "purpose",
+            "D": "mission"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 20,
+          "stem": "Encourage them to build (20) ____ and grow the skills they need to thrive.",
+          "options": {
+            "A": "confident",
+            "B": "confidence",
+            "C": "confidently",
+            "D": "confide"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 21,
+          "stem": "Your (21) ____ can be the spark that motivates a young mind",
+          "options": {
+            "A": "permission",
+            "B": "guidance",
+            "C": "application",
+            "D": "dependence"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 22,
+          "stem": "(22) ____ these small acts of companionship, their days become brighter and more joyful.",
+          "options": {
+            "A": "Owing to",
+            "B": "Regardless of",
+            "C": "Instead of",
+            "D": "Except for"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 23,
+          "stem": "Your presence can (23) ____ their spirits and bring them comfort",
+          "options": {
+            "A": "lift",
+            "B": "drop",
+            "C": "break",
+            "D": "lose"
+          },
+          "answer": "A"
+        }
+      ],
+      "passage": "Make a Difference – Volunteer with Us! Your time and kindness can change lives.\nWhy Volunteer? Volunteering opens doors to new experiences, helping you connect (18) ____ others while making a real impact. You meet people from different backgrounds and learn from diverse perspectives. It's a meaningful way to reach out to people who are in need, making a positive difference for yourself and those around you.\nWays to Contribute\nCommunity Clean-Up: Be part of our (19) ____ to restore beauty to local parks and streets. Together, we create a cleaner, more welcoming space that everyone can enjoy and feel proud of.\nMentorship for Youth: Step into a rewarding role as a mentor, helping students navigate their studies and set meaningful goals. Encourage them to build (20) ____ and grow the skills they need to thrive. Your (21) ____ can be the spark that motivates a young mind to aim higher and achieve more.\nElderly Care Visits: Spend time with seniors in care facilities, sharing stories and listening to theirs. (22) ____ these small acts of companionship, their days become brighter and more joyful. Your presence can (23) ____ their spirits and bring them comfort when they need it most."
+    },
+    {
+      "type": "rewrite",
+      "instruction": "Rewrite the following sentences without changing their original meanings, using the given cues or words in brackets.",
+      "questions": [
+        {
+          "n": 24,
+          "stem": "Our school has raised more than fifty million dong for flood victims this month. (passive)",
+          "answer": "More than fifty million dong has been raised for flood victims by our school this month.",
+          "lead": "More than fifty million dong"
+        },
+        {
+          "n": 25,
+          "stem": "Will the city council build a new pedestrian bridge over the river next year? (passive)",
+          "answer": "Will a new pedestrian bridge be built over the river by the city council next year?",
+          "lead": "Will a new pedestrian bridge"
+        },
+        {
+          "n": 26,
+          "stem": "Minh stayed up late to finish his history assignment. He felt exhausted during the first period. (because/but)",
+          "answer": "Minh felt exhausted during the first period because he stayed up late to finish his history assignment."
+        },
+        {
+          "n": 27,
+          "stem": "Lan designed the poster for the charity event. She also wrote the invitation email. (but/and)",
+          "answer": "Lan designed the poster for the charity event and (she) also wrote the invitation email."
+        },
+        {
+          "n": 28,
+          "stem": "The weather forecast predicted heavy rain. The volunteers still decided to clean up the beach. (although/or)",
+          "answer": "Although the weather forecast predicted heavy rain, the volunteers still decided to clean up the beach."
+        },
+        {
+          "n": 29,
+          "stem": "Someone played the violin beautifully in the music room, and I heard it.",
+          "answer": "I heard the violin played (someone play the violin) beautifully in the music room.",
+          "lead": "I heard"
+        },
+        {
+          "n": 30,
+          "stem": "A famous street artist painted a colorful mural on the wall, and tourists stood watching him.",
+          "answer": "Tourists watched a famous street artist paint a colorful mural on the wall.",
+          "lead": "Tourists watched"
+        },
+        {
+          "n": 31,
+          "stem": "I started working in this hotel six months ago.",
+          "answer": "I have worked (been working) in this hotel for six months.",
+          "lead": "I have"
+        },
+        {
+          "n": 32,
+          "stem": "I have never seen such a beautiful place before.",
+          "answer": "It's the first time I have seen such a beautiful place.",
+          "lead": "It's the first time"
+        },
+        {
+          "n": 33,
+          "stem": "We haven't had a family reunion in our hometown since 2021.",
+          "answer": "We last had a family reunion in our hometown in 2021.",
+          "lead": "We last"
+        }
+      ]
+    }
+  ]
+}

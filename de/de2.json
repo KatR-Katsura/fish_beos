@@ -1,0 +1,332 @@
+{
+  "id": 2,
+  "title": "ENGLISH 10 - FINAL TEST 2",
+  "subject": "Tiếng Anh 10 - Đề ôn kiểm tra cuối học kỳ I",
+  "answerSource": "Ảnh đề không có đáp án. Đáp án do Claude tự giải, cần đối chiếu với đáp án của thầy cô.",
+  "sections": [
+    {
+      "type": "arrange",
+      "instruction": "Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful paragraph or letter in each of the following questions.",
+      "questions": [
+        {
+          "n": 1,
+          "stem": "Hi Ben,\na. I feel much stronger and more energized.\nb. I've been following the workout routine you recommended, and it's been amazing!\nc. The exercises are challenging but effective.\nd. Thanks again for helping me get started on this journey!\ne. I appreciate your advice on staying consistent.\nBest, Michael",
+          "options": {
+            "A": "b – a – d – e – c",
+            "B": "a – d – c – b – e",
+            "C": "a – b – d – c – e",
+            "D": "b – a – c – e – d"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 2,
+          "stem": "a. First, I would appreciate it if you could tell me what the entry requirements are. I finished upper-secondary school last summer. Could you please let me know if I still need to take a test? If there is one, please let me know where I can find detailed information about it.\nb. Next, I would like to know the course fee and the daily wage for the apprenticeship. It is very important for me to have this information so that I can decide if I can afford to study at your school.\nc. Finally, it would be great if you write back to me with details about what topics it will cover and how long it will take. I look forward to hearing from you. Yours faithfully, Hoang Bao Nam\nd. Dear Sir or Madam, I am writing to ask for more information about the tour guide training courses at the SGV Vocational School. I am over 18 years now and I am very interested in travelling and exploring different cultures. I would really like to apply for one of your courses.",
+          "options": {
+            "A": "d – b – a – c",
+            "B": "b – d – a – c",
+            "C": "d – a – b – c",
+            "D": "c – d – a – b"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 3,
+          "stem": "a. In addition, most famous universities such as Oxford or Cambridge require students to use English proficiently. Therefore, learning English is one of the necessary ways to provide more opportunities for them to study overseas.\nb. There are many reasons why we should learn English. Firstly, English is an international language which is spoken by millions of people worldwide. In education, English is the compulsory subject of many school programs. For this reason, if students want to get good results in class, they will have to make every effort to study English well.\nc. Finally, learning English can help us communicate effectively with foreigners around the world. In general, English plays an important part in the modern world.\nd. Secondly, learning a foreign language helps learners understand and discover other cultures and customs. For instance, people can read books, magazines and news to learn about various cultures because most of them are written in English.",
+          "options": {
+            "A": "b – a – d – c",
+            "B": "a – b – d – c",
+            "C": "b – a – c – d",
+            "D": "d – b – a – c"
+          },
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the correct answer to each of the following questions.",
+      "questions": [
+        {
+          "n": 4,
+          "stem": "Mary ____ dinner when her friend ____ at 6.30 yesterday.",
+          "options": {
+            "A": "is having / calls",
+            "B": "was having / called",
+            "C": "had / called",
+            "D": "had / calling"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 5,
+          "stem": "At the moment, she ____ her favorite TV program.",
+          "options": {
+            "A": "watches",
+            "B": "is watching",
+            "C": "has watched",
+            "D": "watched"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 6,
+          "stem": "I've just enrolled at the local technical college. I ____ pottery classes next winter.",
+          "options": {
+            "A": "am going to attend",
+            "B": "will attend",
+            "C": "will be attending",
+            "D": "will have attended"
+          },
+          "answer": "A",
+          "note": "Kế hoạch đã định nên chọn 'am going to'. Cần đối chiếu đáp án."
+        },
+        {
+          "n": 7,
+          "stem": "The book was so ____ that I read it twice.",
+          "options": {
+            "A": "interested",
+            "B": "interesting",
+            "C": "hopeless",
+            "D": "helplessly"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 8,
+          "stem": "The film was ____ I was ____ with it.",
+          "options": {
+            "A": "bore / boring",
+            "B": "boredom / bored",
+            "C": "boring / bored",
+            "D": "bored / boring"
+          },
+          "answer": "C"
+        },
+        {
+          "n": 9,
+          "stem": "Women and men must be given ____ opportunities in education and employment.",
+          "options": {
+            "A": "equal",
+            "B": "equally",
+            "C": "equality",
+            "D": "equalize"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 10,
+          "stem": "They enjoy ____ in a team with others.",
+          "options": {
+            "A": "work",
+            "B": "working",
+            "C": "to work",
+            "D": "worked"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 11,
+          "stem": "The manager allowed them ____ a rest.",
+          "options": {
+            "A": "having",
+            "B": "to have",
+            "C": "to having",
+            "D": "had"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 12,
+          "stem": "Give it a try, but don't ____ a mess of it.",
+          "options": {
+            "A": "do",
+            "B": "make",
+            "C": "take",
+            "D": "have"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 13,
+          "stem": "Her clothes ____ fire while she was cooking.",
+          "options": {
+            "A": "made",
+            "B": "took",
+            "C": "got",
+            "D": "caught"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 14,
+          "stem": "This book ____ since last year, but it ____ yet.",
+          "options": {
+            "A": "has written / didn't finish",
+            "B": "has been written / hasn't been finished",
+            "C": "is writing / didn't finished",
+            "D": "writes / doesn't finish"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 15,
+          "stem": "They ____ home after their work ____.",
+          "options": {
+            "A": "went / had been finished",
+            "B": "had gone / had finished",
+            "C": "went / finished",
+            "D": "had gone / finished"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 16,
+          "stem": "This is a green city designed to reduce its negative impact ____ the environment.",
+          "options": {
+            "A": "on",
+            "B": "away",
+            "C": "about",
+            "D": "with"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 17,
+          "stem": "You must be keen ____ the program.",
+          "options": {
+            "A": "with",
+            "B": "to",
+            "C": "on",
+            "D": "about"
+          },
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "type": "cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the correct word or phrase that best fits each of the numbered blanks.",
+      "questions": [
+        {
+          "n": 18,
+          "stem": "They lived (18) ____",
+          "options": {
+            "A": "healthily",
+            "B": "healthy",
+            "C": "unhealthy",
+            "D": "health"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 19,
+          "stem": "things that are happening (19) ____ the environment",
+          "options": {
+            "A": "for",
+            "B": "to",
+            "C": "with",
+            "D": "on"
+          },
+          "answer": "B"
+        },
+        {
+          "n": 20,
+          "stem": "motorbikes and cars (20) ____ dangerous gases",
+          "options": {
+            "A": "emit",
+            "B": "reduce",
+            "C": "protect",
+            "D": "conserve"
+          },
+          "answer": "A"
+        },
+        {
+          "n": 21,
+          "stem": "make water and soil (21) ____",
+          "options": {
+            "A": "convenient",
+            "B": "renewable",
+            "C": "tasty",
+            "D": "polluted"
+          },
+          "answer": "D"
+        },
+        {
+          "n": 22,
+          "stem": "Scattering rubbish is bad for our health, (22) ____ no one wants to spend time burying it.",
+          "options": {
+            "A": "but",
+            "B": "so",
+            "C": "although",
+            "D": "though"
+          },
+          "answer": "A"
+        }
+      ],
+      "passage": "More than two hundred years ago, the term “environmental pollution” was quite strange to people. They lived (18) ____, drank pure water, and breathed fresh air. Nowadays, the situation is quite different. People all over the world are worried about things that are happening (19) ____ the environment. Actually, it is man that is destroying the surroundings with many kinds of waste. Everybody knows that motorbikes and cars (20) ____ dangerous gases that cause poisonous air and cancer, but no one wants to travel on foot or by bicycle. Manufacturers know that wastes from factories make water and soil (21) ____, but they do not want to spend a lot of their money on treating the wastes safely. Scattering rubbish is bad for our health, (22) ____ no one wants to spend time burying it. Is it worth talking a lot about pollution?",
+      "note": "Mép phải ảnh bị cắt vài từ cuối dòng (They liv…, the wor…, destroying th…, gases that caus…, talking a lot abou…). Phần đó là t điền lại theo ngữ cảnh."
+    },
+    {
+      "type": "rewrite",
+      "instruction": "Rewrite the following sentences",
+      "questions": [
+        {
+          "n": 23,
+          "stem": "Fossil fuels release a large amount of carbon dioxide into the atmosphere. (passive)",
+          "answer": "A large amount of carbon dioxide is released into the atmosphere by fossil fuels."
+        },
+        {
+          "n": 24,
+          "stem": "The manager didn't phone the secretary this morning. (passive)",
+          "answer": "The secretary wasn't phoned by the manager this morning."
+        },
+        {
+          "n": 25,
+          "stem": "We came to the meeting late. There was a traffic jam. (but/ so/ although/ and / or)",
+          "answer": "There was a traffic jam, so we came to the meeting late."
+        },
+        {
+          "n": 26,
+          "stem": "My grandfather has just had his 90th birthday but he's still full of energy.",
+          "answer": "Although my grandfather has just had his 90th birthday, he's still full of energy.",
+          "lead": "Although"
+        },
+        {
+          "n": 27,
+          "stem": "The teacher made his students work hard for the exam.",
+          "answer": "His students were made to work hard for the exam (by the teacher).",
+          "note": "Đề không ghi từ gợi ý nên đáp án có thể khác (vd dạng bị động). Cần đối chiếu."
+        },
+        {
+          "n": 28,
+          "stem": "He was walking along the street. I saw this.",
+          "answer": "I saw him walking along the street."
+        },
+        {
+          "n": 29,
+          "stem": "My parents let us follow in their footsteps. (allow)",
+          "answer": "My parents allow us to follow in their footsteps."
+        },
+        {
+          "n": 30,
+          "stem": "This is the first time my father has come to Da Lat.",
+          "answer": "My father has never come to Da Lat before.",
+          "lead": "My father"
+        },
+        {
+          "n": 31,
+          "stem": "The last time I saw my mother was two weeks ago.",
+          "answer": "I have not seen my mother for two weeks.",
+          "lead": "I have"
+        },
+        {
+          "n": 32,
+          "stem": "My father hasn't bought cigarettes since 2019.",
+          "answer": "The last time my father bought cigarettes was in 2019.",
+          "lead": "The last time"
+        }
+      ]
+    }
+  ]
+}
