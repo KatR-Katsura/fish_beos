@@ -1,32 +1,49 @@
-/* ==========================================================
-   MÀU SẮC: muốn đổi màu cả trang thì chỉ cần sửa khối :root này
-   ========================================================== */
 :root {
-  --c-bg: #f4f5fb;            /* nền trang */
-  --c-surface: #ffffff;       /* nền thẻ, hộp */
-  --c-ink: #1c2236;           /* chữ chính */
-  --c-muted: #667089;         /* chữ phụ */
-  --c-line: #e0e3ef;          /* đường viền */
+  color-scheme: dark;         /* để ô nhập, thanh cuộn cũng tối theo */
 
-  --c-primary: #3f51d9;       /* màu chủ đạo (nút, chọn đáp án) */
-  --c-primary-dark: #2f3fb5;
-  --c-primary-soft: #eceefd;
-  --c-accent: #7a4dd8;        /* màu thứ hai, dùng cho thẻ "Đề ngẫu nhiên" */
+  /* ===== BẢNG MÀU HIỆN TẠI: TỐI DỊU MẮT ===== */
+  --c-bg: #181b24;            /* nền trang */
+  --c-surface: #222736;       /* nền thẻ, hộp */
+  --c-ink: #e4e7f0;           /* chữ chính (không dùng trắng tinh cho đỡ chói) */
+  --c-muted: #99a2b8;         /* chữ phụ */
+  --c-line: #353c50;          /* đường viền */
+
+  --c-primary: #5666e8;       /* màu chủ đạo làm NỀN (nút, đáp án được chọn) */
+  --c-primary-dark: #4453cf;
+  --c-primary-soft: #2c3558;  /* nền nhạt của màu chủ đạo */
+  --c-primary-text: #9aa8ff;  /* màu chủ đạo khi dùng làm CHỮ (sáng hơn để dễ đọc trên nền tối) */
+  --c-accent: #8a5cf0;        /* màu thứ hai, dùng cho thẻ "Đề ngẫu nhiên" */
   --c-on-primary: #ffffff;    /* chữ trên nền màu chủ đạo */
 
-  --c-ok: #15803d;            /* đúng */
-  --c-ok-soft: #e6f6ec;
-  --c-bad: #c62d2d;           /* sai */
-  --c-bad-soft: #fdeaea;
-  --c-warn: #9a5a00;          /* cảnh báo / bỏ trống */
-  --c-warn-soft: #fff3dc;
+  --c-ok: #5fd68a;            /* đúng */
+  --c-ok-soft: #173424;
+  --c-bad: #ff8585;           /* sai */
+  --c-bad-soft: #3b1f24;
+  --c-warn: #f5c04a;          /* cảnh báo / bỏ trống */
+  --c-warn-soft: #3a3014;
 
-  --c-overlay: rgba(20, 24, 45, .55);
-  --c-shadow: rgba(20, 24, 45, .08);
+  --c-overlay: rgba(8, 10, 18, .7);
+  --c-shadow: rgba(0, 0, 0, .35);
 
   --radius: 14px;
   --maxw: 780px;
 }
+
+/* ----------------------------------------------------------
+   MUỐN QUAY LẠI NỀN SÁNG? Xóa khối :root phía trên và dùng
+   khối này (bỏ dấu /* và */ ở hai đầu):
+
+:root {
+  color-scheme: light;
+  --c-bg: #f4f5fb; --c-surface: #ffffff; --c-ink: #1c2236; --c-muted: #667089; --c-line: #e0e3ef;
+  --c-primary: #3f51d9; --c-primary-dark: #2f3fb5; --c-primary-soft: #eceefd; --c-primary-text: #3f51d9;
+  --c-accent: #7a4dd8; --c-on-primary: #ffffff;
+  --c-ok: #15803d; --c-ok-soft: #e6f6ec; --c-bad: #c62d2d; --c-bad-soft: #fdeaea;
+  --c-warn: #9a5a00; --c-warn-soft: #fff3dc;
+  --c-overlay: rgba(20, 24, 45, .55); --c-shadow: rgba(20, 24, 45, .08);
+  --radius: 14px; --maxw: 780px;
+}
+   ---------------------------------------------------------- */
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -55,13 +72,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font-weight: 650;
 }
 .btn:hover { background: var(--c-primary-dark); border-color: var(--c-primary-dark); }
-.btn.ghost { background: var(--c-surface); color: var(--c-primary); }
+.btn.ghost { background: var(--c-surface); color: var(--c-primary-text); }
 .btn.ghost:hover { background: var(--c-primary-soft); }
 .btn.block { width: 100%; }
 .btn:focus-visible, .opt:focus-visible, .card:focus-visible, textarea:focus-visible, input:focus-visible {
   outline: 3px solid var(--c-primary-soft); outline-offset: 0; border-color: var(--c-primary);
 }
-.linkbtn { background: none; border: 0; padding: 8px 0; color: var(--c-primary); font-weight: 600; min-height: 40px; }
+.linkbtn { background: none; border: 0; padding: 8px 0; color: var(--c-primary-text); font-weight: 600; min-height: 40px; }
 
 /* ---------- Trang chủ ---------- */
 .hero { padding: 20px 0 8px; }
@@ -121,13 +138,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
   margin-top: 12px; padding: 16px; background: var(--c-surface);
   border: 1px solid var(--c-line); border-left: 5px solid var(--c-primary); border-radius: var(--radius);
 }
-.blank { font-weight: 700; color: var(--c-primary); white-space: nowrap; }
+.blank { font-weight: 700; color: var(--c-primary-text); white-space: nowrap; }
 
 .q {
   margin-top: 12px; padding: 16px; background: var(--c-surface);
   border: 1px solid var(--c-line); border-radius: var(--radius); box-shadow: 0 1px 3px var(--c-shadow);
 }
-.q-num { font-weight: 800; color: var(--c-primary); margin-bottom: 6px; }
+.q-num { font-weight: 800; color: var(--c-primary-text); margin-bottom: 6px; }
 .q-stem { margin-bottom: 12px; }
 .q-stem.arrange { background: var(--c-bg); padding: 12px 14px; border-radius: 10px; }
 .q-stem.arrange .line { display: block; padding: 3px 0; }
@@ -141,7 +158,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .opt .k {
   flex: none; width: 28px; height: 28px; border-radius: 50%;
   display: inline-flex; align-items: center; justify-content: center;
-  background: var(--c-primary-soft); color: var(--c-primary); font-weight: 800; font-size: .9rem;
+  background: var(--c-primary-soft); color: var(--c-primary-text); font-weight: 800; font-size: .9rem;
 }
 .opt .t { padding-top: 2px; overflow-wrap: anywhere; }
 .opt[aria-checked="true"] { border-color: var(--c-primary); background: var(--c-primary-soft); }
@@ -150,7 +167,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* Câu viết lại: phần "lead" nằm ngay trước ô nhập, cùng một khung */
 .rw-box { border: 2px solid var(--c-line); border-radius: 12px; background: var(--c-surface); padding: 10px 14px; }
 .rw-box:focus-within { border-color: var(--c-primary); }
-.rw-lead { font-weight: 700; color: var(--c-primary); overflow-wrap: anywhere; }
+.rw-lead { font-weight: 700; color: var(--c-primary-text); overflow-wrap: anywhere; }
 .rw-box textarea {
   display: block; width: 100%; min-height: 56px; padding: 4px 0; resize: vertical;
   border: 0; outline: 0; background: transparent; color: var(--c-ink); font: inherit;
@@ -187,7 +204,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .send-status { margin-top: 12px; padding: 10px 14px; border-radius: 10px; font-size: .95rem; }
 .send-status.ok { background: var(--c-ok-soft); color: var(--c-ok); }
 .send-status.fail { background: var(--c-bad-soft); color: var(--c-bad); }
-.send-status.wait { background: var(--c-primary-soft); color: var(--c-primary); }
+.send-status.wait { background: var(--c-primary-soft); color: var(--c-primary-text); }
 
 .r-item { margin-top: 10px; padding: 14px 16px; background: var(--c-surface); border: 1px solid var(--c-line); border-left: 6px solid var(--c-line); border-radius: var(--radius); }
 .r-item.ok { border-left-color: var(--c-ok); }
@@ -198,7 +215,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .badge.ok { background: var(--c-ok-soft); color: var(--c-ok); }
 .badge.bad { background: var(--c-bad-soft); color: var(--c-bad); }
 .badge.skip { background: var(--c-warn-soft); color: var(--c-warn); }
-.badge.info { background: var(--c-primary-soft); color: var(--c-primary); }
+.badge.info { background: var(--c-primary-soft); color: var(--c-primary-text); }
 .r-stem { margin-top: 8px; }
 .r-line { margin-top: 6px; overflow-wrap: anywhere; }
 .r-line b { color: var(--c-muted); font-weight: 600; }
@@ -206,7 +223,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .r-line.good b { color: var(--c-ok); }
 .r-line.mine.wrong { color: var(--c-bad); }
 details.r-more { margin-top: 8px; }
-details.r-more summary { cursor: pointer; color: var(--c-primary); font-weight: 600; min-height: 32px; }
+details.r-more summary { cursor: pointer; color: var(--c-primary-text); font-weight: 600; min-height: 32px; }
 .r-two { display: grid; gap: 10px; margin-top: 10px; }
 @media (min-width: 640px) { .r-two { grid-template-columns: 1fr 1fr; } }
 .r-col { padding: 10px 12px; border-radius: 10px; background: var(--c-bg); overflow-wrap: anywhere; }
